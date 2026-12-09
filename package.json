@@ -24,7 +24,7 @@
     "url-loader": "^4.0.0",
     "webpack": "^5.0.0",
     "webpack-cli": "^5.0.0",
-    "webpack-dev-server": "^5.0.0"
+    "webpack-dev-server": "^6.2.1"
   },
   "dependencies": {},
   "overrides": {
